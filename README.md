@@ -1,10 +1,10 @@
 # 👋 Olá, pessoal!  
 
-Sou **Rodrigo Grisi**, desenvolvedor front-end com paixão por criar interfaces modernas e funcionais 💻.  
+Sou Rodrigo Grisi, desenvolvedor Full Stack em evolução, com experiência na criação de interfaces modernas, responsivas e funcionais.
 
-Atualmente, estou ampliando meus horizontes para o back-end com **NestJS**, **Node.js**, **C#**, e **.NET**, buscando me tornar um profissional full-stack e entregar soluções completas e robustas. 🚀  
+Atuo no desenvolvimento de soluções web, unindo visão de produto, cuidado com a experiência do usuário e construção de aplicações eficientes. Tenho experiência com front-end e venho ampliando minha atuação no back-end, trabalhando com tecnologias como Node.js, NestJS, C#, .NET e APIs REST.
 
-Sempre em busca de aprendizado contínuo e desafios que estimulem meu crescimento! 🌟  
+Estou em constante evolução, buscando entregar soluções cada vez mais completas, robustas e alinhadas às necessidades reais dos usuários e negócios.
 
 ---
 
