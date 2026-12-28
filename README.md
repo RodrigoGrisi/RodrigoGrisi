@@ -1,6 +1,6 @@
 # 👋 Olá, pessoal!  
 
-Sou Rodrigo Grisi, desenvolvedor Full Stack em evolução, com experiência na criação de interfaces modernas, responsivas e funcionais.
+Sou Rodrigo Grisi, desenvolvedor Full Stack, com experiência na criação de interfaces modernas, responsivas e funcionais.
 
 Atuo no desenvolvimento de soluções web, unindo visão de produto, cuidado com a experiência do usuário e construção de aplicações eficientes. Tenho experiência com front-end e venho ampliando minha atuação no back-end, trabalhando com tecnologias como Node.js, NestJS, C#, .NET e APIs REST.
 
